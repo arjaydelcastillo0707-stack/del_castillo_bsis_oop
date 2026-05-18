@@ -1,0 +1,3 @@
+2026-001,apd,BSIS
+200041,arjay,bsis
+& C:/Users/Ramstore/AppData/Local/Python/pythoncore-3.14-64/python.exe c:/Users/Ramstore/Documents/week11_mini_project/main.py,arjay,bsis
